@@ -38,7 +38,7 @@ Seu backend ainda tem cobertura de testes zero. Use o **Plan Agent** para criar 
    > ![Static Badge](https://img.shields.io/badge/-Prompt-text?style=social&logo=github%20copilot)
    >
    > ```prompt
-   > I want to add backend FastAPI tests in a separate tests directory.
+   > Let's plan for adding backend FastAPI tests in a separate tests directory.
    > ```
 
 1. Aguarde o Copilot gerar o primeiro plano. Se ele fizer perguntas, responda da melhor forma possível.

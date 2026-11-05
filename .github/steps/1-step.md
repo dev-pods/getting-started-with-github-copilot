@@ -46,17 +46,30 @@ Vamos iniciar nosso ambiente de desenvolvimento, usar o Copilot para aprender um
 
 1. Aguarde um momento para o Visual Studio Code carregar no seu navegador.
 
-1. Na barra lateral esquerda, clique na aba de extensões e verifique se as extensões `GitHub Copilot` e `Python` estão instaladas e habilitadas.
+1. Na barra lateral esquerda, clique na aba de extensões e verifique se as extensões `GitHub Copilot Chat` e `Python` estão instaladas e habilitadas.
 
-   <img width="350" alt="copilot extension for VS Code" src="../images/copilot-extension-vscode.png" />
+   <img width="350" alt="Extensão GitHub Copilot Chat para VS Code" src="../images/copilot-extension-vscode.png" />
 
-   <img width="350" alt="python extension for VS Code" src="../images/python-extension-vscode.png" />
+   <img width="350" alt="Extensão Python para VS Code" src="../images/python-extension-vscode.png" />
+
+   <details>
+   <summary>🔎 A extensão GitHub Copilot Chat não aparece? ❓</summary>
+
+   Se a extensão GitHub Copilot Chat não aparecer, verifique se você está conectado ao GitHub Copilot. Localize o ícone do **GitHub Copilot** no canto inferior direito da janela do VS Code.
+
+   | Ícone na barra de status | É necessário entrar | Copilot ativo |
+   | --- | --- | --- |
+   | <img width="300" alt="Menu do Copilot com a opção de usar recursos de IA" src="../images/copilot-sign-in-button.png" /> | <img width="300" alt="Botão para entrar no Copilot Chat" src="../images/copilot-sign-in-button-clicked.png" /> | <img width="300" alt="Menu do Copilot mostrando as sugestões em linha ativadas" src="../images/copilot-signed-in.png" /> |
+
+   Você já pode continuar, mesmo que a extensão ainda não esteja visível na aba de extensões.
+
+   </details>
 
 1. No topo do VS Code, localize e clique no ícone **Toggle Chat** para abrir um painel lateral do Copilot Chat.
 
    <img width="150" alt="image" src="../images/toggle-chat-icon.png" />
 
-   > 🪧 **Nota:** Se esta é sua primeira vez usando o GitHub Copilot, você precisará aceitar os termos de uso para continuar.
+   > 🪧 **Nota:** Se esta é sua primeira vez usando o GitHub Copilot, talvez seja necessário aceitar os termos de uso para continuar.
 
 1. Certifique-se de que está no **Ask Mode** para nossa primeira interação
 
